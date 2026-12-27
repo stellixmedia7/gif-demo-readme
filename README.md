@@ -1,1 +1,1 @@
-# gif-demo-readme
+# GIF Demo
